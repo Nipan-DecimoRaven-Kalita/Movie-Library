@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/Javascript/MovieApiProject/Style/style.css">
+    <title>Movie Library</title>
+</head>
+<body>
+
+   <div class="login-box" id="loginpage">
+
+        <h1>Movie Library</h1>
+        <p>Login to continue</p>
+
+        <div class="input-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter username">
+        </div>
+
+        <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter password">
+        </div>
+
+        <button type="submit">LOGIN</button>
+
+    </div>
+
+    <div id="moviepage">
+
+    <div class="search-container">
+
+        <h1>Movie Library</h1>
+
+        <div class="search-box">
+
+            <input 
+                type="text" 
+                id="movieSearch" 
+                placeholder="Search for a movie..."
+            >
+
+            <button id="searchButton">Search</button>
+
+        </div>
+        
+<div id="movieResults"></div>
+<button id="loadMoreButton">Load More</button>
+    </div>
+
+</div>
+    
+    <script src="/Javascript/MovieApiProject/Script/app.js"></script>
+</body>
+</html>
